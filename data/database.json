@@ -2,7 +2,7 @@
     "meta":  {
                  "source":  "2026 Budget Control.xlsx",
                  "sheet":  "Transactions",
-                 "generatedAt":  "2026-12-18T10:39:34.5778467+08:00",
+                 "generatedAt":  "2026-12-23T12:24:45.7133199+08:00",
                  "recordCount":  52
              },
     "transactions":  [
@@ -391,10 +391,10 @@
                              "accountCode":  "5-02-99-990",
                              "particulars":  "Samillano-Burial Supplies",
                              "department":  "1016",
-                             "estimatedAmount":  15925,
+                             "estimatedAmount":  15310,
                              "referenceNumber":  "",
                              "dvNumber":  "",
-                             "status":  "Pending PPMP"
+                             "status":  "Pending PR"
                          },
                          {
                              "transactionNumber":  "SBO-26-036",
@@ -503,8 +503,8 @@
                              "department":  "1016",
                              "estimatedAmount":  60000,
                              "referenceNumber":  "2026-12-446",
-                             "dvNumber":  "",
-                             "status":  "Pending DV (Issues)"
+                             "dvNumber":  "2026-12-1916",
+                             "status":  "MTO - Pending"
                          },
                          {
                              "transactionNumber":  "SBO-26-047",
@@ -512,7 +512,7 @@
                              "particulars":  "Siquijor - Meals",
                              "department":  "1021",
                              "estimatedAmount":  5300,
-                             "referenceNumber":  "",
+                             "referenceNumber":  "2026-10-405-E",
                              "dvNumber":  "2026-10-1609",
                              "status":  "MTO - Released"
                          },
@@ -522,7 +522,7 @@
                              "particulars":  "Siquijor - Transportation",
                              "department":  "1021",
                              "estimatedAmount":  1000,
-                             "referenceNumber":  "",
+                             "referenceNumber":  "2026-10-405-D",
                              "dvNumber":  "2026-10-1609",
                              "status":  "MTO - Released"
                          }
