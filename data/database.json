@@ -2,8 +2,8 @@
     "meta":  {
                  "source":  "2026 Budget Control.xlsx",
                  "sheet":  "Transactions",
-                 "generatedAt":  "2026-12-23T12:34:40.9729657+08:00",
-                 "recordCount":  52
+                 "generatedAt":  "2026-12-23T18:02:05.5543725+08:00",
+                 "recordCount":  53
              },
     "transactions":  [
                          {
@@ -525,6 +525,16 @@
                              "referenceNumber":  "2026-10-405-D",
                              "dvNumber":  "2026-10-1609",
                              "status":  "MTO - Released"
+                         },
+                         {
+                             "transactionNumber":  "SBO-26-049",
+                             "accountCode":  "5-02-99-010",
+                             "particulars":  "Ordinance No. 2026-11 \u0026 12",
+                             "department":  "1021",
+                             "estimatedAmount":  52500,
+                             "referenceNumber":  "",
+                             "dvNumber":  "",
+                             "status":  ""
                          }
                      ]
 }
