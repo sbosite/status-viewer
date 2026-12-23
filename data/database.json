@@ -2,7 +2,7 @@
     "meta":  {
                  "source":  "2026 Budget Control.xlsx",
                  "sheet":  "Transactions",
-                 "generatedAt":  "2026-12-23T12:24:45.7133199+08:00",
+                 "generatedAt":  "2026-12-23T12:34:40.9729657+08:00",
                  "recordCount":  52
              },
     "transactions":  [
@@ -168,9 +168,9 @@
                          },
                          {
                              "transactionNumber":  "SBO-26-013",
-                             "accountCode":  "TRU Fund",
+                             "accountCode":  "5-02-99-990",
                              "particulars":  "TRU Body Plate (Jeofrey)",
-                             "department":  "T/L",
+                             "department":  "1021",
                              "estimatedAmount":  8850,
                              "referenceNumber":  "JO",
                              "dvNumber":  "",
